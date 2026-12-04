@@ -1,3 +1,2 @@
-# intro-to-topology 
-
-PreTeXt source for my intro topology notes
+This project is now maintained on
+[PreTeXt.Plus](https://pretext.plus/@ClontzSouthAL/topcls).
